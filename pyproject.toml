@@ -35,6 +35,7 @@ dependencies = [
     "tqdm",
     "numpy",
     "pandas",
+    "openpyxl",
 ]
 
 [tool.setuptools]
