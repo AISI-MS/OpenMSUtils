@@ -2,7 +2,7 @@ from .ModificationUtils import ModificationUtils, Modification
 from .ProteinUtils import Peptide
 from .NucleicAcidUtils import Nucleotide, Oligonucleotide
 from .accurate_molmass import EnhancedFormula
-from .FragmentTables import (
+from .NucleicAcidListMatrix import (
     FragmentIon,
     ION_SERIES,
     MatrixCell,
